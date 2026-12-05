@@ -1,4 +1,10 @@
+<div align="center">
+
 # FileCollector && MemRegions
+
+## Change language: [English](README.en.md)
+
+</div>
 
 Этот репозиторий содержит решение двух технических задач для отбора на стажировку на позицию C++ Developer в Лабораторию Касперского.
 
@@ -24,6 +30,7 @@
 │   ├── CMakeLists.txt
 │   ├── CMakePresets.json
 │   ├── LICENSE
+│   ├── README.en.md
 │   └── README.md
 │
 ├── MemRegions/
@@ -50,10 +57,12 @@
 │   ├── CMakeLists.txt
 │   ├── CMakePresets.json
 │   ├── LICENSE
+│   ├── README.en.md
 │   └── README.md
 │
 ├── .gitignore
 ├── LICENSE
+├── README.en.md
 └── README.md
 ```
 
@@ -74,3 +83,13 @@
 ## Лицензия / авторство
 
 Тестовое задание. Автор - Куропатин Владислав Сергеевич, студент 2-го курса РТУ МИРЭА.
+
+---
+
+## Контакты
+
+Я открыт для конструктивной критики и предложений по улучшению кода. Если вы нашли ошибку или знаете, как сделать что-то лучше - пожалуйста, свяжитесь со мной!
+
+[![Telegram](https://img.shields.io/badge/-MordaRedFox-0088cc?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MordaRedFox)
+&nbsp;
+[![Email](https://img.shields.io/badge/-mordaredfox@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mordaredfox@gmail.com)

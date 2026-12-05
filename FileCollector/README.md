@@ -1,4 +1,10 @@
+<div align="center">
+
 # FileCollector
+
+## Change language: [English](README.en.md)
+
+</div>
 
 Потокобезопасный класс `FileCollector`, собирающий файл из чанков, приходящих по "сети" в произвольном порядке. Чанки могут пересекаться, дублироваться и приходить с разрывами. Один файл может собираться несколькими потоками одновременно; разные файлы синхронизируются независимо и не мешают друг другу.
 
@@ -362,3 +368,13 @@ ctest --test-dir build --output-on-failure
 ## Лицензия / авторство
 
 Тестовое задание. Автор - Куропатин Владислав Сергеевич, студент 2-го курса РТУ МИРЭА.
+
+---
+
+## Контакты
+
+Я открыт для конструктивной критики и предложений по улучшению кода. Если вы нашли ошибку или знаете, как сделать что-то лучше - пожалуйста, свяжитесь со мной!
+
+[![Telegram](https://img.shields.io/badge/-MordaRedFox-0088cc?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MordaRedFox)
+&nbsp;
+[![Email](https://img.shields.io/badge/-mordaredfox@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mordaredfox@gmail.com)

@@ -1,4 +1,10 @@
+<div align="center">
+
 # MemRegions - читаемые регионы памяти процесса (Windows, C++)
+
+## Change language: [English](README.en.md)
+
+</div>
 
 Консольная утилита, которая по **PID** или **имени процесса** выводит в консоль только те регионы виртуальной памяти целевого процесса, которые можно прочитать через `ReadProcessMemory` без ошибки доступа. Для каждого региона печатаются адрес начала, адрес конца, размер и параметры защиты.
 
@@ -340,3 +346,13 @@ RESULT: OK - every reported region is actually readable
 ## Лицензия / авторство
 
 Тестовое задание. Автор - Куропатин Владислав Сергеевич, студент 2-го курса РТУ МИРЭА.
+
+---
+
+## Контакты
+
+Я открыт для конструктивной критики и предложений по улучшению кода. Если вы нашли ошибку или знаете, как сделать что-то лучше - пожалуйста, свяжитесь со мной!
+
+[![Telegram](https://img.shields.io/badge/-MordaRedFox-0088cc?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MordaRedFox)
+&nbsp;
+[![Email](https://img.shields.io/badge/-mordaredfox@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mordaredfox@gmail.com)
